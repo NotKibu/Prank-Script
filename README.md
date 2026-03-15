@@ -1,4 +1,10 @@
-# Prank-Script
+> **Side Note:** DO NOT USE THIS TO PRANK THEM WITHOUT THEIR CONSENT!
+
+> THEY CAN FREAK OUT REALLY BAD! (speaking from personal expeirience)
+
+# Prank Script
+<img alt="Static Badge" src="https://img.shields.io/badge/SCRIPT-PRANK-blue">
+
 <p>This a prank script you can prank your friends with.</p>
 <p>I know nobody will use it but so what?</p>
 <p>Enjoy when you can!</p>
