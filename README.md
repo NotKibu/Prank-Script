@@ -1,7 +1,3 @@
-> **Side Note:** DO NOT USE THIS TO PRANK THEM WITHOUT THEIR CONSENT!
-
-> THEY CAN FREAK OUT REALLY BAD! (speaking from personal expeirience)
-
 # Prank Script
 <img alt="Static Badge" src="https://img.shields.io/badge/SCRIPT-PRANK-blue">
 
@@ -10,3 +6,6 @@
 <p>Enjoy when you can!</p>
 <p>I will leave both versions of the scripts open source (one with close button, second with not)</p>
 <p>Compiled version is free to download, but if you don't trust this you can use PyInstaller you compile it yourself.</p>
+
+> **Side Note:** DO NOT USE THIS TO PRANK THEM WITHOUT THEIR CONSENT!
+> <br>THEY CAN FREAK OUT REALLY BAD! (speaking from personal expeirience)
