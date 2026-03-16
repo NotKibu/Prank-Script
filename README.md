@@ -7,4 +7,4 @@
 <p>I will leave both versions of the scripts open source (one with close button, second with not)</p>
 <p>Compiled version is free to download, but if you don't trust this you can use PyInstaller you compile it yourself.</p>
 
-> **Side Note:** Close it with Task Manager
+> **Side Note:** You close it with Task Manager.
